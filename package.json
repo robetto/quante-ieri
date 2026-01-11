@@ -1,0 +1,26 @@
+{
+  "name": "quante-ieri",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mi si è rotta la punta... di nuovo! 😤✏️",
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:web": "turbo run dev --filter=@quante-ieri/web",
+    "dev:mobile": "turbo run dev --filter=@quante-ieri/mobile",
+    "build": "turbo run build",
+    "build:web": "turbo run build --filter=@quante-ieri/web",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rimraf node_modules",
+    "db:migrate": "supabase db push",
+    "db:generate": "supabase gen types typescript --local > packages/shared/src/database.types.ts"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "rimraf": "^6.0.0",
+    "typescript": "^5.6.0"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
